@@ -1,0 +1,3 @@
+# ~/.config/fwm/autostart (dijalankan saat mulai dan saat Super+R)
+gsettings set org.gnome.desktop.interface cursor-theme 'Bibata-Modern-Amber'
+gsettings set org.gnome.desktop.interface cursor-size 24
